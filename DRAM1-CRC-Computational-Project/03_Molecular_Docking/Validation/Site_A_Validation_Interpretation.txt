@@ -1,0 +1,44 @@
+# Site A — Redocking RMSD Analysis
+
+## Dataset used
+This table corresponds specifically to `63J_redocking_RMSD_run.pdbqt` and its matching Vina log.
+The RMSD values are transcribed from the executed RDKit/Meeko analysis cell in the supplied Colab notebook.
+The nine Vina scores match the `REMARK VINA RESULT` values in the supplied PDBQT file.
+
+| Pose | Vina score (kcal/mol) | RMSD (Å) |
+|---:|---:|---:|
+| 1 | -12.361 | 3.86 |
+| 2 | -11.294 | 3.85 |
+| 3 | -11.126 | 4.07 |
+| 4 | -11.012 | 4.14 |
+| 5 | -10.844 | 7.47 |
+| 6 | -10.793 | 6.87 |
+| 7 | -10.720 | 7.51 |
+| 8 | -10.629 | 11.23 |
+| 9 | -10.602 | 6.96 |
+
+## Descriptive statistics
+- Number of poses: 9
+- Mean RMSD: 6.22 Å
+- Median RMSD: 6.87 Å
+- Standard deviation (sample): 2.49 Å
+- Minimum RMSD: 3.85 Å (Pose 2)
+- Maximum RMSD: 11.23 Å
+- Mean Vina score: -11.042 kcal/mol
+- Pearson correlation between Vina score and RMSD: r = 0.65 (descriptive only; n=9)
+
+## Interpretation
+Pose 1 has the most favorable Vina score (-12.361 kcal/mol), whereas Pose 2 has the lowest RMSD (3.85 Å). Thus, the pose ranked best by Vina score is not the same as the pose with the closest geometric agreement to the crystallographic reference.
+
+All nine RMSD values are above 2 Å. Under the commonly used approximate redocking criterion of RMSD around or below 2 Å, these results do not demonstrate accurate recovery of the crystallographic pose. The result should therefore be described as limited/unsuccessful pose reproduction under the tested setup, not as a successful validation.
+
+The correlation is descriptive only and should not be interpreted inferentially because only nine poses from one docking run are included.
+
+## Scope and reproducibility notes
+- Target structure: GLS1, PDB ID 5HL1.
+- Crystallographic ligand reference: corrected chain A ligand file `63J_chain_A_crystal_corrected.sdf`.
+- Docking software: AutoDock Vina 1.2.7.
+- Docking output analysed: `63J_redocking_RMSD_run.pdbqt`.
+- RMSD calculation in the notebook: RDKit `rdMolAlign.CalcRMS` after converting PDBQT poses with Meeko.
+- Validation was performed for Site A only; no Site B RMSD result was available.
+

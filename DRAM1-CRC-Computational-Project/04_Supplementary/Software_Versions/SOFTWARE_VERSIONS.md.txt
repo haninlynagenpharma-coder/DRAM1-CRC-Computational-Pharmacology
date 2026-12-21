@@ -1,0 +1,35 @@
+# Software and Computational Tools
+
+This document summarizes the software environments and computational tools used in the DRAM1–CRC project.
+
+## 1. Python Analysis
+
+- Environment: Google Colab
+- Programming language: Python
+- Main libraries:
+  - pandas
+  - NumPy
+  - Matplotlib
+  - Seaborn
+
+## 2. R Analysis
+
+- Environment: RStudio
+- Programming language: R
+- Main packages:
+  - DESeq2
+  - GSVA
+  - clusterProfiler
+  - tidyverse
+  - ggplot2
+  - pheatmap
+
+## 3. Molecular Docking
+
+- Environment: Google Colab
+- Docking software: AutoDock Vina (version 1.2.7)
+- Molecular structure preparation and analysis tools were used as part of the docking workflow.
+
+## Reproducibility
+
+The analyses were performed using the computational environments and tools listed above. This document identifies the main software used in the project without specifying package versions that were not systematically recorded.

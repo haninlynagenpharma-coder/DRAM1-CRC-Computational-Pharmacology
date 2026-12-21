@@ -1,0 +1,66 @@
+# References
+
+## 1. Dataset and Data Repository
+
+1. Edgar, R., Domrachev, M., & Lash, A. E. (2002). Gene Expression Omnibus: NCBI gene expression and hybridization array data repository. *Nucleic Acids Research, 30*(1), 207–210. https://doi.org/10.1093/nar/30.1.207
+
+2. NCBI Gene Expression Omnibus (GEO). Dataset GSE245085.  
+   https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245085
+
+## 2. DRAM1 Biology and Cancer-Related Mechanisms
+
+3. Crighton, D., Wilkinson, S., O'Prey, J., Syed, N., Smith, P., Harrison, P. R., Gasco, M., Garrone, O., Crook, T., & Ryan, K. M. (2006). DRAM, a p53-induced modulator of autophagy, is critical for apoptosis. *Cell, 126*(1), 121–134. https://doi.org/10.1016/j.cell.2006.05.034
+
+4. Geng, J., Zhang, R., Yuan, X., Xu, H., Zhu, Z., Wang, X., Wang, Y., Xu, G., Guo, W., Wu, J., & Qin, Z.-H. (2020). DRAM1 plays a tumor suppressor role in NSCLC cells by promoting lysosomal degradation of EGFR. *Cell Death & Disease, 11*, 768. https://doi.org/10.1038/s41419-020-02979-9
+
+5. Feng, Q., Cheng, M., Jin, J., Zhang, S., Bai, Y., & Xu, J. (2022). DRAM1 plays a tumor suppressor role in clear cell renal cell carcinoma through modulating Akt signaling. *Acta Histochemica, 124*(3), 151874. https://doi.org/10.1016/j.acthis.2022.151874
+
+6. Li, J., Long, J. S., Huerta Uribe, A., Minton, A., Neo, J. H., Fernández-Palanca, P., Shokry, E., O'Prey, J., McEwan, D., Sumpton, D., & Ryan, K. M. (2026). A lysosomal DRAM1-GLUT1-NADPH axis coordinates glucose sensing with metabolic reprogramming. *Molecular Cell*. https://doi.org/10.1016/j.molcel.2026.10.022
+
+## 3. Glutamine Metabolism and Glutaminase in Cancer
+
+7. Robinson, M. M., McBryant, S. J., Tsukamoto, T., Rojas, C., Ferraris, D. V., Hamilton, S. K., Hansen, J. C., & Curthoys, N. P. (2007). Novel mechanism of inhibition of rat kidney-type glutaminase by bis-2-(5-phenylacetamido-1,2,4-thiadiazol-2-yl)ethyl sulfide (BPTES). *Biochemical Journal, 406*(3), 407–414. https://doi.org/10.1042/BJ20070039
+
+8. Song, Z., Wei, B., Lu, C., Li, P., & Chen, L. (2017). Glutaminase sustains cell survival via the regulation of glycolysis and glutaminolysis in colorectal cancer. *Oncology Letters, 14*(3), 3117–3123. https://doi.org/10.3892/ol.2017.6538
+
+9. Raczka, A. M., & Reynolds, P. A. (2019). Glutaminase inhibition in renal cell carcinoma therapy. *Cancer Drug Resistance, 2*(2), 356–364. https://doi.org/10.20517/cdr.2018.004
+
+10. Masisi, B. K., El Ansari, R., Alfarsi, L., Craze, M. L., Jewa, N., Oldfield, A., Cheung, H., Toss, M., Rakha, E. A., & Green, A. R. (2021). The biological and clinical significance of glutaminase in luminal breast cancer. *Cancers, 13*(16), 3963. https://doi.org/10.3390/cancers13163963
+
+11. Miyamoto, R., Takigawa, H., Yuge, R., Shimizu, D., Ariyoshi, M., Otani, R., Tsuboi, A., Tanaka, H., Yamashita, K., Hiyama, Y., Urabe, Y., Ishikawa, A., Sentani, K., & Oka, S. (2024). Analysis of anti-tumor effect and mechanism of GLS1 inhibitor CB-839 in colorectal cancer using a stroma-abundant tumor model. *Experimental and Molecular Pathology, 137*, 104896. https://doi.org/10.1016/j.yexmp.2024.104896
+
+12. Tarrado-Castellarnau, M., et al. (2025). Glutaminase as a metabolic target of choice to counter acquired resistance to Palbociclib by colorectal cancer cells. *Oncogene, 44*, 3386–3406. https://doi.org/10.1038/s41388-025-03495-w
+
+13. Gross, M. I., et al. (2014). Antitumor activity of the glutaminase inhibitor CB-839 in triple-negative breast cancer. *Molecular Cancer Therapeutics, 13*(4), 890–901. https://doi.org/10.1158/1535-7163.MCT-13-0870
+
+## 4. Colorectal Cancer, Metabolic Reprogramming, and Tumor Microenvironment
+
+14. Bounaama, A., Djerdjouri, B., et al. (2025). Matrix metalloproteinase 9 implication during colorectal carcinogenesis. Effect of doxycycline. *Fundamental & Clinical Pharmacology, 39*(3), e70012. https://doi.org/10.1111/fcp.70012
+
+15. Abdelaziz, I., Bounaama, A., Djerdjouri, B., & Amir-Tidadini, Z.-C. (2024). Low-dose dimethylfumarate attenuates colitis-associated cancer in mice through M2 macrophage polarization and blocking oxidative stress. *Toxicology and Applied Pharmacology, 489*, 117018. https://doi.org/10.1016/j.taap.2024.117018
+
+16. Allal, B.-E., Mendonça, S., Bounaama, A., Fresco, P., Djerdjouri, B., Gonçalves, J., & Velho, S. (2026). GLUT1/SGLT1 balance associates with high-glucose buffering of metformin-induced lysosomal deacidification and mTORC1 inhibition in colorectal cancer. *European Journal of Pharmacology, 1033*, 179242. https://doi.org/10.1016/j.ejphar.2026.179242
+
+## 5. RNA-seq and Pathway Analysis Methods
+
+17. Love, M. I., Huber, W., & Anders, S. (2014). Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. *Genome Biology, 15*, 550. https://doi.org/10.1186/s13059-014-0550-8
+
+18. Hänzelmann, S., Castelo, R., & Guinney, J. (2013). GSVA: Gene set variation analysis for microarray and RNA-seq data. *BMC Bioinformatics, 14*, 7. https://doi.org/10.1186/1471-2105-14-7
+
+19. Yu, G., Wang, L. G., Han, Y., & He, Q. Y. (2012). clusterProfiler: An R package for comparing biological themes among gene clusters. *OMICS, 16*(5), 284–287. https://doi.org/10.1089/omi.2011.0118
+
+## 6. Biomarker and Molecular Assay Reporting Guidelines
+
+20. McShane, L. M., Altman, D. G., Sauerbrei, W., Taube, S. E., Gion, M., & Clark, G. M. (2005). REporting recommendations for tumour MARKer prognostic studies (REMARK). *British Journal of Cancer, 93*, 387–391. https://doi.org/10.1038/sj.bjc.6602678
+
+21. Bustin, S. A., Ruijter, J. M., van den Hoff, M. J. B., Kubista, M., Pfaffl, M. W., Shipley, G. L., Tran, N., Rödiger, S., Untergasser, A., Mueller, R., Nolan, T., Milavec, M., Burns, M. J., Huggett, J. F., Vandesompele, J., & Wittwer, C. T. (2025). MIQE 2.0: Revision of the Minimum Information for Publication of Quantitative Real-Time PCR Experiments Guidelines. *Clinical Chemistry, 71*(6), 634–651. https://doi.org/10.1093/clinchem/hvaf043
+
+## 7. Molecular Docking and Structural Data
+
+21. Trott, O., & Olson, A. J. (2010). AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. *Journal of Computational Chemistry, 31*(2), 455–461. https://doi.org/10.1002/jcc.21334
+
+22. Eberhardt, J., Santos-Martins, D., Tillack, A. F., & Forli, S. (2021). AutoDock Vina 1.2.0: New docking methods, expanded force field, and Python bindings. *Journal of Chemical Information and Modeling, 61*(8), 3891–3898. https://doi.org/10.1021/acs.jcim.1c00203
+
+23. RCSB Protein Data Bank. PDB entry 5HL1.  
+    https://www.rcsb.org/structure/5HL1
+
