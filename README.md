@@ -77,8 +77,6 @@ Main components included:
 - Selection of chain A for the initial docking workflow.
 - Redocking and comparison with the crystallographic ligand pose.
 
-**Docking validation note:** The initial Chain A redocking analysis produced a mean RMSD of approximately 6.22 Å across nine poses. None of the poses achieved an RMSD below 2 Å. Therefore, the current setup did not demonstrate accurate reproduction of the crystallographic binding pose, and the docking results should be interpreted cautiously.
-
 ## 5. Repository Structure
 
 ```text
@@ -127,7 +125,6 @@ The findings should be interpreted within the limitations of the available data 
 - Differential expression and pathway-level results require cautious interpretation in the context of sample size and experimental design.
 - The available analyses do not provide functional validation of DRAM1 as a predictive biomarker.
 - Molecular docking validation did not reproduce the crystallographic ligand pose with high accuracy under the tested setup.
-- The structural analysis focused on Chain A; equivalence between the binding pockets of chains A and B was not independently established.
 
 ## 8. Reproducibility and Supplementary Materials
 
